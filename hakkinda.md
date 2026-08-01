@@ -2,22 +2,29 @@
 layout: page
 title: "Hakkında"
 permalink: /hakkinda/
-description: "Bu blog neden var, neyi kimin için yazıyorum, nasıl iletişime geçilir."
+description: "Sapa Yollar neden var, yazılar nasıl hazırlanıyor ve iletişim."
 ---
 
-Merhaba. Burada tek bir konuda derinleşen, gerçekten denenmiş şeyleri anlatan
-rehberler yayınlıyorum. Amaç arama motorundan gelen bir kişinin sorusunun
-cevabını tek yazıda, reklam yığını olmadan bulması.
+Sapa Yollar, Türkiye'de kalabalığa teslim olmamış yerler için rota rehberi
+yayınlıyor: turizm broşürlerine girmemiş köyler, yaylalar, göller ve koylar.
 
-## Nasıl yazıyorum
+Amaç, bir yeri "keşfedilmemiş cennet" diye pazarlamak değil. Bir yere gitmeden
+önce insanın gerçekten merak ettiği şeyleri tek yazıda toplamak: oraya nasıl
+gidiliyor, hangi ay gidilir, yol nasıl, kalacak yer var mı, neyi bilmeden
+gidenler pişman oluyor.
 
-- Her yazı tek bir arama niyetine cevap verir.
-- Fiyat, süre, mesafe gibi bilgiler tarihlidir ve güncellenir.
-- Denemediğim bir şeyi denemiş gibi anlatmam; kaynak veririm.
+## Yazılar nasıl hazırlanıyor
 
-## İş birliği
+- Her yazı tek bir bölgeye odaklanır, tek bir arama sorusuna cevap verir.
+- Mesafeler ve süreler yaklaşık verilir; sezona ve yol durumuna göre değişir.
+- Fiyat vermek yerine fiyatı belirleyen şeyi anlatırım — sezon, hafta sonu,
+  tek pansiyonlu köy olması gibi. Rakamlar hızla eskiyor.
+- Sponsorlu bir içerik olursa yazının başında açıkça belirtilir.
 
-Sponsorlu içerik, banner ve satış ortaklığı iş birliklerine açığım. Sponsorlu
-her yazı açıkça etiketlenir.
+## Katkı ve düzeltme
 
-**İletişim:** GitHub üzerinden.
+Bir bilgi eskimişse, yol kapanmışsa ya da bir işletme kapandıysa haber verin;
+yazıyı güncelleyip güncelleme tarihini düşerim.
+
+Site kaynak koduyla birlikte GitHub'da açık duruyor; düzeltme önerisi doğrudan
+oradan da gönderilebilir.

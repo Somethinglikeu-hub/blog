@@ -1,15 +1,15 @@
-# infenglov blog
+# Sapa Yollar
 
 Jekyll tabanlı, GitHub Pages'te ücretsiz yayınlanan niş blog iskeleti.
 
 ## Yayına alma (GitHub Pages)
 
-1. `infenglov` hesabında yeni repo aç:
-   - **Kullanıcı sitesi** istiyorsan repo adı tam olarak `infenglov.github.io`
-     olmalı → site `https://infenglov.github.io` adresinde açılır, `_config.yml`
+1. GitHub hesabında yeni repo aç:
+   - **Kullanıcı sitesi** istiyorsan repo adı tam olarak `<kullanici>.github.io`
+     olmalı → site `https://<kullanici>.github.io` adresinde açılır, `_config.yml`
      içindeki `baseurl` boş kalır.
    - **Proje sitesi** istiyorsan repo adı serbest (örn. `blog`) → site
-     `https://infenglov.github.io/blog` olur ve `baseurl: "/blog"` yazmalısın.
+     `https://<kullanici>.github.io/blog` olur ve `baseurl: "/blog"` yazmalısın.
 
 2. Bu klasörü push'la:
 
@@ -18,7 +18,7 @@ Jekyll tabanlı, GitHub Pages'te ücretsiz yayınlanan niş blog iskeleti.
    git init -b main
    git add .
    git commit -m "blog iskeleti"
-   git remote add origin https://github.com/infenglov/infenglov.github.io.git
+   git remote add origin https://github.com/<kullanici>/<kullanici>.github.io.git
    git push -u origin main
    ```
 
