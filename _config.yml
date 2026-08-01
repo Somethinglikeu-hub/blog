@@ -8,8 +8,9 @@ lang: tr
 
 # GitHub Pages'te kullanıcı sitesi (infenglov.github.io) ise baseurl boş kalsın.
 # Proje sitesi (infenglov.github.io/blog) ise: baseurl: "/blog"
-url: "https://infenglov.github.io"
-baseurl: ""
+url: "https://somethinglikeu-hub.github.io"
+baseurl: "/blog"
+repo: "https://github.com/Somethinglikeu-hub/blog"
 
 permalink: /:title/
 timezone: Europe/Istanbul

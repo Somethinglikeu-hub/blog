@@ -62,6 +62,14 @@ a:hover { text-decoration-style: dotted; }
 .post-list h2 a:hover { color: var(--accent); }
 .post-list p { margin: .3rem 0 0; color: var(--muted); }
 
+.empty {
+  background: var(--card); border: 1px dashed var(--line); border-radius: 8px;
+  padding: 2rem 1.5rem; margin: 2rem 0 3rem; color: var(--muted);
+  font-family: ui-sans-serif, system-ui, sans-serif; font-size: .95rem;
+}
+.empty p { margin: .2rem 0; }
+.empty strong { color: var(--fg); }
+
 .meta { font-family: ui-sans-serif, system-ui, sans-serif; font-size: .82rem; color: var(--muted); margin: 0; }
 
 /* post */

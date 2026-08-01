@@ -20,4 +20,4 @@ cevabını tek yazıda, reklam yığını olmadan bulması.
 Sponsorlu içerik, banner ve satış ortaklığı iş birliklerine açığım. Sponsorlu
 her yazı açıkça etiketlenir.
 
-**İletişim:** [github.com/infenglov](https://github.com/infenglov)
+**İletişim:** GitHub üzerinden.

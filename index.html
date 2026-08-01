@@ -7,6 +7,13 @@ title: "Ana Sayfa"
   <p>{{ site.description }}</p>
 </section>
 
+{% if site.posts.size == 0 %}
+<div class="empty">
+  <p><strong>Henüz yazı yok.</strong></p>
+  <p>İlk yazı <code>_posts/</code> klasörüne eklendiğinde burada listelenir.</p>
+</div>
+{% endif %}
+
 <ul class="post-list">
   {% for post in paginator.posts %}
   <li>
