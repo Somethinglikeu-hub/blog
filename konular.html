@@ -1,0 +1,15 @@
+---
+layout: page
+title: "Konular"
+permalink: /konular/
+description: "Sitedeki tüm yazılar konu başlıklarına göre."
+---
+{% assign cats = site.categories | sort %}
+{% for cat in cats %}
+  <h2 id="{{ cat[0] | slugify }}">{{ cat[0] }} <small>({{ cat[1].size }})</small></h2>
+  <ul>
+    {% for post in cat[1] %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="meta">— {{ post.date | date: "%d.%m.%Y" }}</span></li>
+    {% endfor %}
+  </ul>
+{% endfor %}

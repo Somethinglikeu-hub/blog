@@ -1,0 +1,14 @@
+{% assign rel = site.posts | where_exp: "p", "p.url != page.url" %}
+{% if rel.size > 0 %}
+<section class="related">
+  <h2>Bunlar da ilgini çekebilir</h2>
+  <ul class="card-list">
+    {% for p in rel limit: 3 %}
+    <li class="card">
+      <a href="{{ p.url | relative_url }}"><strong>{{ p.title }}</strong></a>
+      <p>{{ p.description | default: p.excerpt | strip_html | truncate: 120 }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

@@ -1,0 +1,51 @@
+title: "İnfen Glov"
+tagline: "Niş rehberler, gezi notları ve dürüst incelemeler"
+description: >-
+  Tek bir konuda derinlemesine, SEO uyumlu rehberler yayınlayan kişisel blog.
+  Gezi planları, karşılaştırmalar ve deneyime dayalı incelemeler.
+author: "infenglov"
+lang: tr
+
+# GitHub Pages'te kullanıcı sitesi (infenglov.github.io) ise baseurl boş kalsın.
+# Proje sitesi (infenglov.github.io/blog) ise: baseurl: "/blog"
+url: "https://infenglov.github.io"
+baseurl: ""
+
+permalink: /:title/
+timezone: Europe/Istanbul
+
+# Sosyal / SEO
+social:
+  twitter: ""
+  instagram: ""
+  youtube: ""
+
+# Para kazanma ayarları — dolduran yerlerde otomatik görünür, boşsa gizlenir.
+monetization:
+  adsense_client: ""        # örn: ca-pub-1234567890123456
+  booking_aid: ""           # Booking.com affiliate ID
+  amazon_tag: ""
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-paginate
+
+paginate: 8
+paginate_path: "/sayfa/:num/"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "infenglov"
+      toc: true
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
