@@ -1,0 +1,50 @@
+name: Check built blog links
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check links and generated error page
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+
+          root = Path("_site")
+
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.hrefs = []
+              def handle_starttag(self, tag, attrs):
+                  if tag == "a":
+                      self.hrefs.append(dict(attrs).get("href", ""))
+
+          pages = list(root.rglob("*.html"))
+          assert root / "404.html" in pages
+          for page in pages:
+              parser = Links()
+              parser.feed(page.read_text())
+              if page == root / "404.html":
+                  # These anchors must appear in the page body as well as the header.
+                  for url in ["/blog/", "/blog/konular/"]:
+                      assert parser.hrefs.count(url) >= 2, (page, url)
+              for href in parser.hrefs:
+                  url = urlsplit(href)
+                  if url.netloc or not url.path.startswith("/blog/"):
+                      continue
+                  path = root / unquote(url.path.removeprefix("/blog/"))
+                  assert path.is_file() or (path / "index.html").is_file(), (page, href)
+          print(f"Validated internal navigation across {len(pages)} HTML pages")
+          PY
